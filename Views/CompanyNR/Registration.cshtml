@@ -1,0 +1,132 @@
+﻿@using Comapny.Models;
+@model CNR
+@{
+    ViewBag.Title = "Registration";
+}
+
+<div>
+    <h3>Company Registration Form</h3>
+    <br />
+    @using (Html.BeginForm("Register", "CompanyNR", FormMethod.Post))
+    {
+        <table>
+            <thead>
+                <tr>
+                    <th> @Html.LabelFor(m => m.CompanyName)</th>
+                    <th></th>
+                    <th> @Html.LabelFor(m => m.CompanyRegistrationNo)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>@Html.TextBoxFor(m => m.CompanyName)</td>
+                    <td></td>
+                    <td>@Html.TextBoxFor(m => m.CompanyRegistrationNo)</td>
+                </tr>
+
+
+
+
+</table>
+        <h4> Company Addresses</h4>
+        <div>
+            <table>
+                <thead>
+                    <tr>
+                        <th> @Html.LabelFor(m => m.Type)</th>
+                        <th> @Html.LabelFor(m => m.HouseNo)</th>
+                        <th> @Html.LabelFor(m => m.Street)</th>
+                        <th> @Html.LabelFor(m => m.Landmark)</th>
+                        <th> @Html.LabelFor(m => m.City)</th>
+                        <th> @Html.LabelFor(m => m.State)</th>
+                        <th> @Html.LabelFor(m => m.Country)</th>
+                        <th> @Html.LabelFor(m => m.zipcode)</th>
+                        <th>Actions</th>
+                        
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>@Html.TextBoxFor(m => m.Type)</td>
+                        <td>@Html.TextBoxFor(m => m.HouseNo)</td>
+                        <td>@Html.TextBoxFor(m => m.Street)</td>
+                        <td>@Html.TextBoxFor(m => m.Landmark)</td>
+                        <td>@Html.TextBoxFor(m => m.City)</td>
+                        <td>@Html.TextBoxFor(m => m.State)</td>
+                        <td>@Html.TextBoxFor(m => m.Country)</td>
+                        <td>@Html.TextBoxFor(m => m.zipcode)</td>
+
+                        <td><input type="submit" value="Remove address" class="btn btn-primary" style="background-color:red"  /></td>
+
+
+
+                    </tr>
+                    <tr>
+                        <td>
+                            <input type="submit" value="Add Another Address" class="btn btn-primary" style="background-color:blue" />
+                        </td>
+                    </tr>
+                    
+                       
+                   
+                </tbody>
+            </table>
+
+            <h4>HR Details</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>@Html.LabelFor(m=>m.FirstName)</th>
+                        <th>@Html.LabelFor(m=>m.MiddleName)</th>
+                        <th>@Html.LabelFor(m=>m.LastName)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>@Html.TextBoxFor(m=>m.FirstName)</td>
+                        <td>@Html.TextBoxFor(m=>m.MiddleName)</td>
+                        <td>@Html.TextBoxFor(m=>m.LastName)</td>
+                    </tr>
+                </tbody>
+
+                <thead>
+                    <tr>
+                        <th>@Html.LabelFor(m=>m.UserName)</th>
+                        <th>@Html.LabelFor(m=>m.Gender)</th>
+                        <th>@Html.LabelFor(m=>m.DateOfBirth)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>@Html.TextBoxFor(m => m.UserName)</td>
+                        <td>
+                            @Html.TextBoxFor(m => m.Gender)
+                    </td>
+                    <td>@Html.TextBoxFor(m => m.DateOfBirth)</td>
+                </tr>
+                    
+                    <tr>
+                    <td>
+                        Email: @Html.TextBoxFor(m => m.Email)
+                    </td>
+                </tr>
+                  
+                    <tr>
+                        <td>
+                            <input type="submit" value="Remove" style="background-color:red" align="Center" class="btn btn-primary" />
+                        </td>
+                    </tr>
+                    <tr><td> <input type="submit" value="Add Another Email" class="btn btn-primary" style=" background-color:blue" /></td></tr>
+                    <tr><td><input type="submit" value="Save" class="btn-success" style="background-color:forestgreen" /></td></tr>
+                   
+                   
+
+                </tbody>
+                
+               
+            </table>
+        </div>
+
+     }
+</div>
+
